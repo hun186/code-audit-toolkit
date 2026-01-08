@@ -1,0 +1,26 @@
+{
+  "ext": [
+    "py",
+    "js",
+    "ts",
+    "tsx",
+    "cs"
+  ],
+  "ignore_dirs": [
+    ".git",
+    "__pycache__",
+    "node_modules",
+    ".venv",
+    "dist",
+    "build"
+  ],
+  "ignore_files": [
+    "* - 複製*.py",
+    "*.min.js",
+    "*.map",
+    "*.lock"
+  ],
+  "dir_depth": 2,
+  "top": 15,
+  "out": ".audit/report"
+}

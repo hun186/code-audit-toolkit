@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "code-audit-toolkit"
+version = "0.1.1"
+description = "Recursive codebase audit: lines/functions/classes with CSV+HTML report and optional Tkinter UI."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "code-audit-toolkit"}]
+keywords = ["audit", "metrics", "lines-of-code", "refactor", "report"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent"
+]
+
+[project.scripts]
+code-audit = "code_audit.cli:main"
+code-audit-ui = "code_audit.ui_tk:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
